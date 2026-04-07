@@ -1,0 +1,8 @@
+.git/
+.worktrees/
+target/
+*.md
+.gitignore
+.dockerignore
+.idea/
+.vscode/
